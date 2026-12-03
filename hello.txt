@@ -1,1 +1,2 @@
 Hello Jenkins Git Integration 
+Automatic Trigger Test 
